@@ -1,13 +1,6 @@
 name: Java workflow
 
-on:
-  push:
-    branches:
-      - trunk
-  pull_request:
-    branches:
-      - trunk
-
+on: workflow_dispatch
 env:
   NODE_VERSION: '13.x'
 
